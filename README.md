@@ -1,2 +1,2 @@
-# netplus-jeopardy
-Test your knowledge in CompTIA Network+ Jeopardy style  
+# netplus-trivia
+Test your knowledge in CompTIA Network+ topics.  
